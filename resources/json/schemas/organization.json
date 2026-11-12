@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.thecompanioncircle.org.uk/#organisation",
+      "name": "The Companion Circle",
+      "alternateName": "Coventry Companions",
+      "url": "https://www.thecompanioncircle.org.uk/",
+      "description": "A Coventry-based companionship organisation connecting older people with friendly companions, social activities and community support.",
+      "areaServed": { "@type": "City", "name": "Coventry" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Coventry",
+        "addressRegion": "West Midlands",
+        "addressCountry": "GB"
+      },
+      "telephone": "+44-24-7600-0000",
+      "email": "hello@thecompanioncircle.co.uk",
+      "knowsLanguage": "en-GB"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.thecompanioncircle.org.uk/#website",
+      "url": "https://www.thecompanioncircle.org.uk/",
+      "name": "The Companion Circle",
+      "publisher": { "@id": "https://www.thecompanioncircle.org.uk/#organisation" },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.thecompanioncircle.org.uk/#webpage",
+      "url": "https://www.thecompanioncircle.org.uk/",
+      "name": "The Companion Circle | Elderly Companionship in Coventry",
+      "isPartOf": { "@id": "https://www.thecompanioncircle.org.uk/#website" },
+      "about": { "@id": "https://www.thecompanioncircle.org.uk/#organisation" },
+      "description": "Friendly companionship, home visits, telephone befriending and social activities for older people across Coventry.",
+      "inLanguage": "en-GB"
+    }
+  ]
+}
