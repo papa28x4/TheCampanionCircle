@@ -22,6 +22,14 @@
   --maxw:1180px;
   --whatsapp:#25D366;
   --whatsapp-dark:#128C7E;
+
+  --success-bg:     #ecfdf3;
+  --success-border: #a6e0b8;
+  --success-text:   #166534;
+
+  --error-bg:       #fef2f2;
+  --error-border:   #f5b5b5;
+  --error-text:     #991b1b;
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -360,6 +368,20 @@ fieldset{border:0;padding:0;margin:0}
 .form-success h3{color:var(--sage);margin-top:0}
 .form-success:focus{outline:none}
 
+.form-status.success {
+    background: var(--success-bg);
+    border-color: var(--success-border);
+    border-left-color: var(--success-text);
+    color: var(--success-text);
+}
+
+.form-status.error {
+    background: var(--error-bg);
+    border-color: var(--error-border);
+    border-left-color: var(--error-text);
+    color: var(--error-text);
+}
+
 /* ---------- Details / accordions ---------- */
 details.acc{
   background:var(--white);border:1px solid var(--line);border-radius:var(--radius-sm);
@@ -615,3 +637,5 @@ details.acc .acc-body ul{margin-bottom:0}
 .leaflet-control-attribution{font-size:.78rem}
 
 noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;margin:16px}
+
+[hidden] { display: none !important; }

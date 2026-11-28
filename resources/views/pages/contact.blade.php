@@ -170,10 +170,10 @@
               </div>
               <p class="error full" id="e-consent-err" hidden>Please confirm you are happy for us to contact you.</p>
 
-              <div class="hp" aria-hidden="true">
+              {{-- <div class="hp" aria-hidden="true">
                 <label for="e-website">Leave this field empty</label>
                 <input id="e-website" name="website" type="text" tabindex="-1" autocomplete="off">
-              </div>
+              </div> --}}
 
               <div class="full">
                 <button class="btn btn-primary" type="submit">Send my enquiry</button>
