@@ -2,6 +2,7 @@
 
 // use App\Http\Controllers\PagesController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\EnquiryController;
 
 // Route::get('/', function () {
 //     return view('welcome');
@@ -67,6 +68,10 @@ Route::get('testimonials', function () {
     return view('pages.testimonials');
 });
 
+
+Route::post('/enquiries', [EnquiryController::class, 'store'])
+    ->middleware('throttle:5,1')     // max 5 submissions per IP per minute
+    ->name('enquiries.store');
 
 // Route::get('/', [PagesController::class, 'index'])->name('home');
 

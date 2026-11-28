@@ -18,5 +18,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 
   <script src="{{ asset('js/index.js') }}"></script>
+  
+  @stack('child-scripts')
 </body>
 </html>

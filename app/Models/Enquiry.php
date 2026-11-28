@@ -1,0 +1,29 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Enquiry extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'name',
+        'phone',
+        'email',
+        'subject',
+        'area',
+        'type',
+        'method',
+        'times',
+        'notes',
+        'consent',
+        'ip_address',
+        'user_agent',
+    ];
+
+    protected $casts = [
+        'consent' => 'boolean',
+    ];
+}

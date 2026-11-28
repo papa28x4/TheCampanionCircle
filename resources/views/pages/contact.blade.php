@@ -2,6 +2,10 @@
 
 @section('title', 'Contact | The Companion Circle')
 
+@push('head')
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+@endpush
+
 @section('content')
    <section class="page" id="page-contact" data-name="Contact us"
   data-title="Contact Us | Request Companionship in Coventry"
@@ -182,3 +186,6 @@
    </section>
 @endsection
 
+@push('child-scripts')
+    <script src="{{ asset('js/submitcontact.js') }}"></script>
+@endpush

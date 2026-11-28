@@ -24,7 +24,7 @@
     <!-- Leaflet — interactive map on the Contact page -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 
-
+    @stack('head')
     <link rel="stylesheet" href="{{ asset('css/index.css') }}">
 
     <x-structured-data path="organization.json" />

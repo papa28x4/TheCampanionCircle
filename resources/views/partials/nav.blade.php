@@ -43,7 +43,7 @@
 
     <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
       <ul>
-        <li><a href="/home" data-nav="home">Home</a></li>
+        <li><a href="/" data-nav="home">Home</a></li>
         <li><a href="/about" data-nav="about">About</a></li>
         <li><a href="/services" data-nav="services">Services</a></li>
         <li><a href="/activities" data-nav="activities">Activities</a></li>
@@ -62,7 +62,7 @@
         <span class="label">024 7600 0000</span>
         <span class="sr-only">Call The Companion Circle</span>
       </a>
-      <a class="btn btn-primary btn-sm" href="#/contact">Request Companionship</a>
+      <a class="btn btn-primary btn-sm" href="/contact">Request Companionship</a>
     </div>
   </div>
 </header>
