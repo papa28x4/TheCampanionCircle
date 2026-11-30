@@ -43,31 +43,11 @@
 
     <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
       <ul>
-        <li><a href="{{ route('home') }}" data-nav="home"
-           @class(['nav-link', 'is-active' => request()->routeIs('home')])
-           @if(request()->routeIs('home')) aria-current="page" @endif>
-           Home</a>
-        </li>
-        <li><a href="{{ route('about') }}" data-nav="about"
-          @class(['nav-link', 'is-active' => request()->routeIs('about*')])
-          @if(request()->routeIs('about*')) aria-current="page" @endif>
-          About</a>
-        </li>
-        <li><a href="{{ route('services') }}" data-nav="services"
-          @class(['nav-link', 'is-active' => request()->routeIs('services*')])
-          @if(request()->routeIs('services*')) aria-current="page" @endif>
-          Services</a>
-        </li>
-        <li><a href="{{ route('activities') }}" data-nav="activities"
-          @class(['nav-link', 'is-active' => request()->routeIs('activities*')])
-          @if(request()->routeIs('activities*')) aria-current="page" @endif>
-          Activities</a>
-        </li>
-        <li><a href="{{ route('contact') }}" data-nav="contact"
-          @class(['nav-link', 'is-active' => request()->routeIs('contact*')])
-          @if(request()->routeIs('contact*')) aria-current="page" @endif>
-          Contact</a>
-        </li>
+         <x-nav-link route="home"     :href="route('home')">Home</x-nav-link>
+         <x-nav-link route="about*"   :href="route('about')">About</x-nav-link>
+         <x-nav-link route="services*" :href="route('services')">Services</x-nav-link>
+         <x-nav-link route="activities*" :href="route('activities')">Activities</x-nav-link>
+         <x-nav-link route="contact*" :href="route('contact')">Contact</x-nav-link>
       </ul>
     </nav>
 
