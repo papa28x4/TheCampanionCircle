@@ -43,14 +43,31 @@
 
     <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
       <ul>
-        <li><a href="/" data-nav="home">Home</a></li>
-        <li><a href="/about" data-nav="about">About</a></li>
-        <li><a href="/services" data-nav="services">Services</a></li>
-        <li><a href="/activities" data-nav="activities">Activities</a></li>
-        <!-- <li><a href="#/volunteer" data-nav="volunteer">Volunteers</a></li>
-        <li><a href="#/coventry" data-nav="coventry">Community</a></li>
-        <li><a href="#/blog" data-nav="blog">Blog</a></li> -->
-        <li><a href="/contact" data-nav="contact">Contact</a></li>
+        <li><a href="{{ route('home') }}" data-nav="home"
+           @class(['nav-link', 'is-active' => request()->routeIs('home')])
+           @if(request()->routeIs('home')) aria-current="page" @endif>
+           Home</a>
+        </li>
+        <li><a href="{{ route('about') }}" data-nav="about"
+          @class(['nav-link', 'is-active' => request()->routeIs('about*')])
+          @if(request()->routeIs('about*')) aria-current="page" @endif>
+          About</a>
+        </li>
+        <li><a href="{{ route('services') }}" data-nav="services"
+          @class(['nav-link', 'is-active' => request()->routeIs('services*')])
+          @if(request()->routeIs('services*')) aria-current="page" @endif>
+          Services</a>
+        </li>
+        <li><a href="{{ route('activities') }}" data-nav="activities"
+          @class(['nav-link', 'is-active' => request()->routeIs('activities*')])
+          @if(request()->routeIs('activities*')) aria-current="page" @endif>
+          Activities</a>
+        </li>
+        <li><a href="{{ route('contact') }}" data-nav="contact"
+          @class(['nav-link', 'is-active' => request()->routeIs('contact*')])
+          @if(request()->routeIs('contact*')) aria-current="page" @endif>
+          Contact</a>
+        </li>
       </ul>
     </nav>
 
