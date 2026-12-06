@@ -10,14 +10,14 @@
 
   <!-- HERO -->
   <div class="hero">
-    <div class="wrap hero-grid">
+    <div class="wrap hero-grid px-0">
       <div>
         <p class="eyebrow">Coventry &amp; surrounding areas</p>
         <h1>Friendship Makes Life Better. Let's Make It Happen in Coventry.</h1>
         <p class="lead">Helping older people enjoy meaningful companionship, friendly conversations and a stronger connection to their local community.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="#/contact">Find a Companion</a>
-          <a class="btn btn-outline" href="#/families">Arrange Support for a Loved One</a>
+          <a class="btn btn-primary" href="{{ route('contact')}}">Find a Companion</a>
+          <a class="btn btn-outline" href="{{ route('families') }}">Arrange Support for a Loved One</a>
         </div>
         <div class="hero-trust">
           <span>
@@ -88,7 +88,7 @@
 
   <!-- WELCOME -->
   <div class="section band-white">
-    <div class="wrap split">
+    <div class="wrap split px-0">
       <div>
         <p class="eyebrow">Welcome</p>
         <h2>A friendly face, a good conversation, and a reason to look forward to the week.</h2>
@@ -111,7 +111,7 @@
 
   <!-- SERVICES -->
   <div class="section">
-    <div class="wrap">
+    <div class="wrap px-0">
       <div class="section-head">
         <p class="eyebrow">Our services</p>
         <h2>Companionship shaped around the person</h2>
@@ -180,7 +180,7 @@
 
   <!-- WHY CHOOSE US -->
   <div class="section band-sage">
-    <div class="wrap split">
+    <div class="wrap split px-0">
       <div>
         <p class="eyebrow">Why choose us</p>
         <h2>Warmth, reliability and respect — every visit</h2>
@@ -218,7 +218,7 @@
 
   <!-- HOW IT WORKS -->
   <div class="section band-white">
-    <div class="wrap">
+    <div class="wrap px-0">
       <div class="section-head">
         <p class="eyebrow">How it works</p>
         <h2>Four simple steps to getting started</h2>
@@ -239,7 +239,7 @@
 
   <!-- ACTIVITIES PREVIEW -->
   <div class="section band-cream2">
-    <div class="wrap">
+    <div class="wrap px-0">
       <div class="section-head">
         <p class="eyebrow">Activities</p>
         <h2>Come along and meet people nearby</h2>
@@ -295,7 +295,7 @@
 
   <!-- FAMILY SUPPORT -->
   <div class="section band-white">
-    <div class="wrap split">
+    <div class="wrap split px-0">
       <div>
         <p class="eyebrow">For families and carers</p>
         <h2>Worried about a parent who lives alone?</h2>
@@ -320,7 +320,7 @@
 
   <!-- VOLUNTEER -->
   <div class="section band-navy">
-    <div class="wrap split">
+    <div class="wrap split px-0">
       <div>
         <p class="eyebrow" style="color:#E4C978">Volunteer with us</p>
         <h2>Could you spare an hour a week?</h2>
@@ -341,7 +341,7 @@
 
   <!-- TESTIMONIALS -->
   <div class="section">
-    <div class="wrap">
+    <div class="wrap px-0">
       <div class="section-head">
         <p class="eyebrow">Testimonials</p>
         <h2>What people tell us</h2>
@@ -372,7 +372,7 @@
 
   <!-- FINAL CTA -->
   <div class="section band-sage">
-    <div class="wrap" style="text-align:center">
+    <div class="wrap px-0" style="text-align:center">
       <h2 style="max-width:24ch;margin-inline:auto">Everyone Deserves Friendship and Connection.</h2>
       <p class="lead" style="margin-inline:auto">Get in touch today. There is no obligation and no pressure — just a friendly conversation about what might help.</p>
       <div class="btn-row" style="justify-content:center">
