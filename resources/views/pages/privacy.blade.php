@@ -49,13 +49,13 @@
 
       <h2>Your rights</h2>
       <p>You have the right to access your personal information, ask for it to be corrected, ask for it to be deleted, restrict or object to certain processing, and receive a portable copy of information you provided. Where processing is based on consent, you can withdraw it at any time.</p>
-      <p>To exercise any of these rights, contact us at <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a>. If you are unhappy with our response, you can complain to the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
+      <p>To exercise any of these rights, contact us at <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a>. If you are unhappy with our response, you can complain to the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
 
       <h2>Security</h2>
       <p>We use appropriate technical and organisational measures to protect personal information, including restricted access, secure storage and staff training. No system is completely secure, but we take our responsibilities seriously.</p>
 
       <h2>Contact</h2>
-      <p>For any privacy question, please contact us at <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
+      <p>For any privacy question, please contact us at <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
     </div>
   </section>
 @endsection

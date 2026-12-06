@@ -27,7 +27,7 @@
 
             <div class="btn-row" style="margin:18px 0 24px">
               <a class="btn btn-whatsapp"
-                href="https://wa.me/442476000000?text=Hello%20The%20Companion%20Circle%2C%20I%20would%20like%20to%20enquire%20about%20companionship."
+                href="https://wa.me/447487300764?text=Hello%20The%20Companion%20Circle%2C%20I%20would%20like%20to%20enquire%20about%20companionship."
                 target="_blank" rel="noopener noreferrer"
                 aria-label="Chat with us on WhatsApp (opens in a new tab)">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -38,7 +38,7 @@
             </div>
             <p class="hint"><strong>WhatsApp is not for emergencies.</strong> If someone is in immediate danger, call 999. For urgent mental health support, contact NHS 111. The Companion Circle is not an emergency service. WhatsApp messages are answered during office hours.</p>
 
-            <p>Email: <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a></p>
+            <p>Email: <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a></p>
             <p>We are based in Coventry and visit across the city. Full postal address to be confirmed.</p>
 
             <div class="notice" style="margin-top:24px">

@@ -661,7 +661,7 @@ noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;
         "addressCountry": "GB"
       },
       "telephone": "+44-24-7600-0000",
-      "email": "hello@thecompanioncircle.co.uk",
+      "email": "enquiries@thecompanioncircle.co.uk",
       "knowsLanguage": "en-GB"
     },
     {
@@ -1999,7 +1999,7 @@ noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;
         </div>
         <p class="hint"><strong>WhatsApp is not for emergencies.</strong> If someone is in immediate danger, call 999. For urgent mental health support, contact NHS 111. The Companion Circle is not an emergency service. WhatsApp messages are answered during office hours.</p>
 
-        <p>Email: <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a></p>
+        <p>Email: <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a></p>
         <p>We are based in Coventry and visit across the city. Full postal address to be confirmed.</p>
 
         <div class="notice" style="margin-top:24px">
@@ -2195,13 +2195,13 @@ noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;
 
     <h2>Your rights</h2>
     <p>You have the right to access your personal information, ask for it to be corrected, ask for it to be deleted, restrict or object to certain processing, and receive a portable copy of information you provided. Where processing is based on consent, you can withdraw it at any time.</p>
-    <p>To exercise any of these rights, contact us at <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a>. If you are unhappy with our response, you can complain to the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
+    <p>To exercise any of these rights, contact us at <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a>. If you are unhappy with our response, you can complain to the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
 
     <h2>Security</h2>
     <p>We use appropriate technical and organisational measures to protect personal information, including restricted access, secure storage and staff training. No system is completely secure, but we take our responsibilities seriously.</p>
 
     <h2>Contact</h2>
-    <p>For any privacy question, please contact us at <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
+    <p>For any privacy question, please contact us at <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
   </div>
 </section>
 
@@ -2238,7 +2238,7 @@ noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;
 
     <h2>More information</h2>
     <p>For independent advice about cookies and online privacy, see the Information Commissioner's Office at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
-    <p>Questions? Email <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a>.</p>
+    <p>Questions? Email <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a>.</p>
   </div>
 </section>
 
@@ -2278,7 +2278,7 @@ noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;
     <p>If you are worried about the safety or wellbeing of a member, please contact us immediately:</p>
     <ul>
       <li>Call <a href="tel:+442476000000">024 7600 0000</a> and ask for the safeguarding lead</li>
-      <li>Email <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a> with "Safeguarding" in the subject line</li>
+      <li>Email <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a> with "Safeguarding" in the subject line</li>
     </ul>
     <p>If someone is in immediate danger, call <strong>999</strong>. For urgent concerns about an adult at risk, contact Coventry City Council's adult social care team.</p>
 
@@ -2336,7 +2336,7 @@ noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;
 
     <h2>Tell us if something is difficult</h2>
     <p>If you find any part of this website hard to use, please tell us. We will do our best to fix it and to give you the information you need in another way.</p>
-    <p>Email <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
+    <p>Email <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
 
     <h2>Enforcement</h2>
     <p>If you are not satisfied with our response, you can contact the Equality Advisory and Support Service (EASS) for advice about your rights under the Equality Act 2010.</p>
@@ -2385,7 +2385,7 @@ noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;
     <p>These terms are governed by the law of England and Wales, and any disputes will be subject to the exclusive jurisdiction of the courts of England and Wales.</p>
 
     <h2>Contact</h2>
-    <p>Questions about these terms? Email <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
+    <p>Questions about these terms? Email <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
   </div>
 </section>
 
@@ -2436,7 +2436,7 @@ noscript .noscript-note{background:#F6E7C8;padding:16px 20px;border-radius:10px;
               WhatsApp: 024 7600 0000
             </a>
           </p>
-          <p><a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a></p>
+          <p><a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a></p>
           <p>Monday to Friday, 9am–5pm</p>
         </div>
       </div>

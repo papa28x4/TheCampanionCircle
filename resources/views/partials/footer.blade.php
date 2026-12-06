@@ -42,7 +42,7 @@
               WhatsApp: +44 7487 300764
             </a>
           </p>
-          <p><a href="mailto:hello@thecompanioncircle.co.uk">enquiriwe@thecompanioncircle.co.uk</a></p>
+          <p><a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a></p>
           <p>Monday to Friday, 9am–5pm</p>
         </div>
       </div>

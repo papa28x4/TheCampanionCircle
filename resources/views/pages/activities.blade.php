@@ -40,7 +40,7 @@
           </dl>
           <a class="card-link" href="{{ route('contact') }}">Register your interest <span aria-hidden="true">→</span></a>
         </article>
-
+        
         <article class="card event">
           <span class="badge-sample">Sample listing</span>
           <h3>Gentle Walking Group</h3>
@@ -66,13 +66,15 @@
           </dl>
           <a class="card-link" href="{{ route('contact') }}">Register your interest <span aria-hidden="true">→</span></a>
         </article>
+
+        
       </div>
 
       <h2 style="margin-top:56px">How booking works</h2>
       <p>You can register interest by phone, through the enquiry form, or by asking a family member to do it for you. We will confirm the details in writing and tell you exactly where to meet, who will be there and what it will cost. If you need transport or a companion to go with you, say so — we will do what we can.</p>
 
       <!-- ADMIN DEMO -->
-      <details class="admin-demo" style="margin-top:40px">
+      {{-- <details class="admin-demo" style="margin-top:40px">
         <summary style="cursor:pointer;font-weight:700;color:var(--navy);font-size:1.05rem">Staff demo: manage event listings (illustration only)</summary>
         <p class="hint" style="margin-top:16px">This is a front-end demonstration of the administrator interface. In production it would be protected by staff sign-in, role-based permissions, an audit trail and a secure database. Nothing entered here is saved or published.</p>
         <form id="admin-form" class="form-grid" style="margin-top:18px">
@@ -83,7 +85,7 @@
           <div class="field full"><button class="btn btn-secondary" type="submit">Add event listing</button></div>
         </form>
         <ul class="admin-list" id="admin-list" aria-live="polite"></ul>
-      </details>
+      </details> --}}
     </div>
   </section>
 @endsection
