@@ -36,7 +36,7 @@
       <p>If you are worried about the safety or wellbeing of a member, please contact us immediately:</p>
       <ul>
         <li>Call <a href="tel:+442476000000">024 7600 0000</a> and ask for the safeguarding lead</li>
-        <li>Email <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a> with "Safeguarding" in the subject line</li>
+        <li>Email <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a> with "Safeguarding" in the subject line</li>
       </ul>
       <p>If someone is in immediate danger, call <strong>999</strong>. For urgent concerns about an adult at risk, contact Coventry City Council's adult social care team.</p>
 

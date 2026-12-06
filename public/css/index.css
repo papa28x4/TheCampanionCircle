@@ -168,6 +168,12 @@ img{height:auto;display:block}
 .auto-grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(275px,1fr))}
 .auto-grid-sm{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .split{display:grid;gap:52px;grid-template-columns:1fr 1fr;align-items:center}
+.abt.split{
+  grid-template-columns:1fr;
+}
+.abt.split p{
+  max-width: 95%;
+}
 .split-wide{grid-template-columns:1.1fr .9fr}
 @media (max-width:900px){
   .split{grid-template-columns:1fr;gap:36px}

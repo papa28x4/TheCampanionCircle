@@ -40,7 +40,7 @@
 
         <details class="acc">
           <summary>Can I arrange companionship for a relative?</summary>
-          <div class="acc-body"><p>Yes, and many of our enquiries come from adult children. We will always seek your relative's consent before making contact, unless there are safeguarding concerns. See our <a href="#/families">families and carers page</a>.</p></div>
+          <div class="acc-body"><p>Yes, and many of our enquiries come from adult children. We will always seek your relative's consent before making contact, unless there are safeguarding concerns. See our <a href="{{ route('families') }}">families and carers page</a>.</p></div>
         </details>
 
         <details class="acc">
@@ -50,7 +50,7 @@
 
         <details class="acc">
           <summary>Where do you operate?</summary>
-          <div class="acc-body"><p>We focus on Coventry and its surrounding neighbourhoods. See <a href="#/coventry">our community page</a> for the areas we currently cover. If you are just outside, ask us — we will be honest about whether we can help.</p></div>
+          <div class="acc-body"><p>We focus on Coventry and its surrounding neighbourhoods. See <a href="{{ route('community') }}">our community page</a> for the areas we currently cover. If you are just outside, ask us — we will be honest about whether we can help.</p></div>
         </details>
 
         <details class="acc">
@@ -70,13 +70,13 @@
 
         <details class="acc">
           <summary>How do I make a complaint or raise a concern?</summary>
-          <div class="acc-body"><p>Call us or email us and ask to speak to the coordinator. We will acknowledge your concern promptly, investigate it and tell you the outcome. Our <a href="#/safeguarding">safeguarding policy</a> sets out how concerns about someone's safety are handled, including when we would involve adult social care or the emergency services.</p></div>
+          <div class="acc-body"><p>Call us or email us and ask to speak to the coordinator. We will acknowledge your concern promptly, investigate it and tell you the outcome. Our <a href="{{ route('safeguarding') }}">safeguarding policy</a> sets out how concerns about someone's safety are handled, including when we would involve adult social care or the emergency services.</p></div>
         </details>
       </div>
 
       <div class="btn-row" style="margin-top:40px">
-        <a class="btn btn-primary" href="#/contact">Ask us something else</a>
-        <a class="btn btn-outline" href="#/volunteer">Become a volunteer</a>
+        <a class="btn btn-primary" href="{{ route('contact') }}">Ask us something else</a>
+        <a class="btn btn-outline" href="{{ route('volunteer') }}">Become a volunteer</a>
       </div>
     </div>
   </section>

@@ -46,8 +46,8 @@
         <p>We never edit a quote to change its meaning, and we never publish feedback about a named person without their explicit agreement.</p>
 
         <div class="btn-row" style="margin-top:30px">
-        <a class="btn btn-primary" href="#/contact">Share your experience</a>
-        <a class="btn btn-outline" href="#/safeguarding">Our safeguarding policy</a>
+        <a class="btn btn-primary" href="{{ route('contact') }}">Share your experience</a>
+        <a class="btn btn-outline" href="{{ route('safeguarding') }}">Our safeguarding policy</a>
         </div>
     </div>
     </section>

@@ -40,7 +40,7 @@
       <p>These terms are governed by the law of England and Wales, and any disputes will be subject to the exclusive jurisdiction of the courts of England and Wales.</p>
 
       <h2>Contact</h2>
-      <p>Questions about these terms? Email <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
+      <p>Questions about these terms? Email <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
     </div>
   </section>
 @endsection

@@ -32,7 +32,7 @@
             <li>Anything that has not worked before, and why</li>
           </ul>
           <p>Please do not send detailed medical information through the general enquiry form. If there is something important we need to know, we will arrange a private conversation.</p>
-          <a class="btn btn-outline" href="#/contact">Make an enquiry</a>
+          <a class="btn btn-outline" href="{{ route('contact') }}">Make an enquiry</a>
         </div>
       </div>
 
@@ -50,8 +50,8 @@
       <p>All companions are recruited through an application process with references, an appropriate DBS check and safeguarding training. Visits are agreed in advance, and there is a named coordinator you can contact if anything feels wrong.</p>
       <p>Our safeguarding policy explains what we do if we have a concern about someone's wellbeing, including when we would need to involve adult social care or the emergency services.</p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="#/safeguarding">Read our safeguarding policy</a>
-        <a class="btn btn-outline" href="#/faqs">Common questions</a>
+        <a class="btn btn-primary" href="{{ route('safeguarding') }}">Read our safeguarding policy</a>
+        <a class="btn btn-outline" href="{{ route('faqs') }}">Common questions</a>
       </div>
     </div>
   </section>

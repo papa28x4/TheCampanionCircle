@@ -95,7 +95,7 @@
         <p>Loneliness among older people is common, and it is often quiet. A chat over a cup of tea, a walk to the shops, or someone to sit alongside at a community group can make an ordinary week feel very different.</p>
         <p>The Companion Circle connects older people in Coventry with friendly, reliable companions who share their interests and respect their independence. We are a companionship organisation — not a care agency and not a medical service. We focus on friendship, conversation, shared hobbies and getting out and about.</p>
         <p>Whether you are looking for company for yourself, or trying to arrange support for a parent or relative, we will listen carefully and take things at your pace.</p>
-        <a class="btn btn-primary" href="#/about">More about who we are</a>
+        <a class="btn btn-primary" href="{{ route('about') }}">More about who we are</a>
       </div>
       <figure class="ph">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -123,56 +123,56 @@
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4 16 4 10.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 3.6c0 5.4-8 9.9-8 9.9z"/></svg></div>
           <h3>One-to-one companionship</h3>
           <p>A regular visit from the same friendly person, built around conversation and shared interests.</p>
-          <a class="card-link" href="#/contact">Enquire about this <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Enquire about this <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></div>
           <h3>Friendly home visits</h3>
           <p>Company at home — a chat, a cup of tea, a shared crossword or simply someone to be with.</p>
-          <a class="card-link" href="#/contact">Enquire about this <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Enquire about this <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3h3l1.5 4.5-2 1.5a12 12 0 0 0 6 6l1.5-2L21 14.5v3a2.5 2.5 0 0 1-2.7 2.5A17.5 17.5 0 0 1 3.5 5.7 2.5 2.5 0 0 1 6.5 3z"/></svg></div>
           <h3>Telephone companionship</h3>
           <p>A friendly call at an agreed time each week — ideal for people who prefer company from home.</p>
-          <a class="card-link" href="#/contact">Enquire about this <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Enquire about this <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg></div>
           <h3>Social activities</h3>
           <p>Small, welcoming groups — coffee mornings, games afternoons, music and crafts.</p>
-          <a class="card-link" href="#/activities">See activities <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('activities') }}">See activities <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c0-5 3-8 8-8s8 3 8 8"/><circle cx="12" cy="7" r="4"/></svg></div>
           <h3>Accompanied walks and outings</h3>
           <p>A stroll in the park, a trip to a garden centre or a visit to a favourite place, together.</p>
-          <a class="card-link" href="#/contact">Enquire about this <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Enquire about this <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.4 11a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div>
           <h3>Shopping companionship</h3>
           <p>Company for the weekly shop, a browse around the market or help carrying bags home.</p>
-          <a class="card-link" href="#/contact">Enquire about this <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Enquire about this <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/></svg></div>
           <h3>Appointment accompaniment</h3>
           <p>Someone to travel with you and keep you company at a GP, hospital or dentist appointment.</p>
-          <a class="card-link" href="#/contact">Enquire about this <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Enquire about this <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/></svg></div>
           <h3>Hobbies, games and conversation</h3>
           <p>Card games, jigsaws, knitting, gardening, music, local history — whatever you enjoy.</p>
-          <a class="card-link" href="#/contact">Enquire about this <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Enquire about this <span aria-hidden="true">→</span></a>
         </article>
       </div>
     </div>
@@ -185,7 +185,7 @@
         <p class="eyebrow">Why choose us</p>
         <h2>Warmth, reliability and respect — every visit</h2>
         <p class="lead">Companionship only works when it feels safe, consistent and genuinely friendly. These are the commitments we build everything around.</p>
-        <a class="btn btn-primary" href="#/safeguarding">Read our safeguarding approach</a>
+        <a class="btn btn-primary" href="{{ route('safeguarding') }}">Read our safeguarding approach</a>
       </div>
       <ul class="feature-list">
         <li>
@@ -231,8 +231,8 @@
         <li><h3>Begin enjoying meaningful companionship</h3><p>If everyone is happy, we agree a regular pattern and keep checking in as things settle.</p></li>
       </ol>
       <div class="btn-row" style="margin-top:36px">
-        <a class="btn btn-primary" href="#/contact">Start with an enquiry</a>
-        <a class="btn btn-outline" href="#/faqs">Read common questions</a>
+        <a class="btn btn-primary" href="{{ route('contact') }}">Start with an enquiry</a>
+        <a class="btn btn-outline" href="{{ route('faqs') }}">Read common questions</a>
       </div>
     </div>
   </div>
@@ -257,7 +257,7 @@
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><dt>Access</dt><dd>Step-free, hearing loop, quiet corner</dd></div>
           </dl>
           <p class="hint">This is a template listing. Real events, dates and venues will be published once confirmed by the organiser.</p>
-          <a class="card-link" href="#/contact">Register your interest <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Register your interest <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card event">
@@ -270,7 +270,7 @@
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><dt>Access</dt><dd>Flat paths, benches, slower pace</dd></div>
           </dl>
           <p class="hint">This is a template listing. Real events, dates and venues will be published once confirmed by the organiser.</p>
-          <a class="card-link" href="#/contact">Register your interest <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Register your interest <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card event">
@@ -283,12 +283,12 @@
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><dt>Access</dt><dd>Step-free, large-print boards available</dd></div>
           </dl>
           <p class="hint">This is a template listing. Real events, dates and venues will be published once confirmed by the organiser.</p>
-          <a class="card-link" href="#/contact">Register your interest <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Register your interest <span aria-hidden="true">→</span></a>
         </article>
       </div>
 
       <div class="btn-row" style="margin-top:34px">
-        <a class="btn btn-secondary" href="#/activities">See all activities</a>
+        <a class="btn btn-secondary" href="{{ route('activities') }}">See all activities</a>
       </div>
     </div>
   </div>
@@ -302,8 +302,8 @@
         <p>Many of our enquiries come from adult children who live far away, or who simply cannot be there as often as they would like. You can enquire on behalf of a relative — we will always ask for their consent before we make contact, unless there are safeguarding concerns.</p>
         <p>We will talk through what your relative enjoys, what a good week looks like for them, and whether companionship is the right fit. If they need regulated personal care or nursing support, we will say so honestly and help point you towards appropriate services.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="#/families">Support for a loved one</a>
-          <a class="btn btn-outline" href="#/contact">Talk to our team</a>
+          <a class="btn btn-primary" href="{{ route('families') }}">Support for a loved one</a>
+          <a class="btn btn-outline" href="{{ route('contact') }}">Talk to our team</a>
         </div>
       </div>
       <figure class="ph">
@@ -327,8 +327,8 @@
         <p>Our companions are ordinary people who are good at listening. If you can offer regular, reliable company — and you enjoy a proper conversation — you could make a real difference to someone's week.</p>
         <p>You do not need care experience. You will need references, an appropriate DBS check and to complete our safeguarding training before you are matched.</p>
         <div class="btn-row">
-          <a class="btn btn-secondary" href="#/volunteer">Become a volunteer</a>
-          <a class="btn btn-ghost-light" href="#/contact">Ask us a question</a>
+          <a class="btn btn-secondary" href="{{ route('volunteer') }}">Become a volunteer</a>
+          <a class="btn btn-ghost-light" href="{{ route('contact') }}">Ask us a question</a>
         </div>
       </div>
       <ul class="feature-list">
@@ -365,7 +365,7 @@
         </article>
       </div>
       <div class="btn-row" style="margin-top:34px">
-        <a class="btn btn-outline" href="#/testimonials">Read more about our feedback</a>
+        <a class="btn btn-outline" href="{{ route('testimonials') }}">Read more about our feedback</a>
       </div>
     </div>
   </div>
@@ -376,7 +376,7 @@
       <h2 style="max-width:24ch;margin-inline:auto">Everyone Deserves Friendship and Connection.</h2>
       <p class="lead" style="margin-inline:auto">Get in touch today. There is no obligation and no pressure — just a friendly conversation about what might help.</p>
       <div class="btn-row" style="justify-content:center">
-        <a class="btn btn-primary" href="#/contact">Request Companionship</a>
+        <a class="btn btn-primary" href="{{ route('contact') }}">Request Companionship</a>
         <a class="btn btn-outline" href="tel:+442476000000">Speak to Our Team</a>
       </div>
     </div>

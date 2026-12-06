@@ -1,5 +1,5 @@
 <a class="whatsapp-float"
-   href="https://wa.me/442476000000?text=Hello%20The%20Companion%20Circle%2C%20I%20would%20like%20to%20enquire%20about%20companionship."
+   href="https://wa.me/447487300764?text=Hello%20The%20Companion%20Circle%2C%20I%20would%20like%20to%20enquire%20about%20companionship."
    target="_blank" rel="noopener noreferrer"
    aria-label="Chat with us on WhatsApp (opens in a new tab)">
   <span class="tooltip" aria-hidden="true">Chat on WhatsApp</span>

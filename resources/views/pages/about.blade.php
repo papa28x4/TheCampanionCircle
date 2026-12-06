@@ -47,18 +47,18 @@
 
     <hr class="divider">
 
-    <div class="split">
+    <div class="abt split">
       <div>
         <h2>Our companions</h2>
         <p>Every companion goes through an application process, provides references, completes an appropriate DBS check and finishes our safeguarding and boundaries training before being introduced to a member.</p>
         <p>We match people carefully — shared interests, a similar sense of humour, practical considerations such as travel and availability. If a match is not right, we will change it. Nobody has to explain themselves or apologise.</p>
-        <a class="btn btn-outline" href="#/safeguarding">Our safeguarding commitment</a>
+        <a class="btn btn-outline" href="{{ route('safeguarding') }}">Our safeguarding commitment</a>
       </div>
-      <div>
+      {{-- <div>
         <h2>Working locally</h2>
         <p>We focus on Coventry and the neighbourhoods where our members live. That local focus means shorter journeys, familiar faces and better connections to community groups.</p>
-        <div class="btn-row"><a class="btn btn-primary" href="#/coventry">Our community in Coventry</a></div>
-      </div>
+        <div class="btn-row"><a class="btn btn-primary" href="{{ route('community') }}">Our community in Coventry</a></div>
+      </div> --}}
     </div>
   </div>
 </section>

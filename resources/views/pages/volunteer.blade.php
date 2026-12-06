@@ -55,7 +55,7 @@
           <h3>Thank you — we have your details</h3>
           <p>One of our coordinators will be in touch within a few working days to arrange an informal chat. There is no obligation at this stage.</p>
           <p class="hint">(Demo note: connect this form to your secure backend, CRM or form service to receive real submissions.)</p>
-          <a class="btn btn-outline" href="#/home">Back to the homepage</a>
+          <a class="btn btn-outline" href="{{ route('home') }}">Back to the homepage</a>
         </div>
 
         <form class="form-grid" data-form novalidate>
@@ -114,7 +114,7 @@
 
           <div class="checkbox-field full">
             <input id="v-consent" name="consent" type="checkbox" required aria-describedby="v-consent-err">
-            <label for="v-consent">I understand that an application, references, identity checks, appropriate DBS checks and safeguarding training may be required before any volunteering placement. I have read the <a href="#/privacy">privacy policy</a>.</label>
+            <label for="v-consent">I understand that an application, references, identity checks, appropriate DBS checks and safeguarding training may be required before any volunteering placement. I have read the <a href="{{ route('privacy') }}">privacy policy</a>.</label>
           </div>
           <p class="error full" id="v-consent-err" hidden>Please confirm that you understand the checks and training required.</p>
 

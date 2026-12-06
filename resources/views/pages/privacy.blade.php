@@ -18,7 +18,7 @@
         <li><strong>Enquiry information:</strong> name, telephone number, email address, whether the enquiry is for you or a relative, general area or postcode, preferred companionship type and contact method, preferred days and times, and any optional notes you choose to provide.</li>
         <li><strong>Volunteer information:</strong> name, email, telephone, location, availability, interests, relevant experience and preferred role.</li>
         <li><strong>Service records:</strong> where companionship goes ahead, we keep limited records of arrangements, contact and any concerns raised.</li>
-        <li><strong>Technical information:</strong> basic, aggregated information about how the website is used, if analytics are enabled (see our <a href="#/cookies">cookie policy</a>).</li>
+        <li><strong>Technical information:</strong> basic, aggregated information about how the website is used, if analytics are enabled (see our <a href="{{ route('cookies') }}">cookie policy</a>).</li>
       </ul>
 
       <h2>What we do not collect through the website</h2>

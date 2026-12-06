@@ -166,7 +166,7 @@
 
               <div class="checkbox-field full">
                 <input id="e-consent" name="consent" type="checkbox" required aria-describedby="e-consent-err">
-                <label for="e-consent">I agree that The Companion Circle may contact me about this enquiry, and I have read the <a href="#/privacy">privacy policy</a>. <span class="req">(required)</span></label>
+                <label for="e-consent">I agree that The Companion Circle may contact me about this enquiry, and I have read the <a href="{{ route('privacy') }}">privacy policy</a>. <span class="req">(required)</span></label>
               </div>
               <p class="error full" id="e-consent-err" hidden>Please confirm you are happy for us to contact you.</p>
 

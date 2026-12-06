@@ -38,7 +38,7 @@
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><dt>Access</dt><dd>Step-free entrance, accessible toilet, hearing loop</dd></div>
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><dt>Cost</dt><dd>To be confirmed</dd></div>
           </dl>
-          <a class="card-link" href="#/contact">Register your interest <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Register your interest <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card event">
@@ -51,7 +51,7 @@
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><dt>Access</dt><dd>Flat paths, benches, slower pace, no steps</dd></div>
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><dt>Cost</dt><dd>To be confirmed</dd></div>
           </dl>
-          <a class="card-link" href="#/contact">Register your interest <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Register your interest <span aria-hidden="true">→</span></a>
         </article>
 
         <article class="card event">
@@ -64,7 +64,7 @@
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><dt>Access</dt><dd>Step-free, adjustable tables, good lighting</dd></div>
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><dt>Cost</dt><dd>To be confirmed</dd></div>
           </dl>
-          <a class="card-link" href="#/contact">Register your interest <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="{{ route('contact') }}">Register your interest <span aria-hidden="true">→</span></a>
         </article>
       </div>
 

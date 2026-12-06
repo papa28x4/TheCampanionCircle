@@ -32,7 +32,7 @@ Route::get('faqs', function () {
     return view('pages.faqs');
 })->name('faqs');
 
-Route::get('/contact', function () {
+Route::get('contact', function () {
     return view('pages.contact');
 })->name('contact');
 
@@ -64,6 +64,13 @@ Route::get('testimonials', function () {
     return view('pages.testimonials');
 })->name('testimonials');
 
+Route::get('volunteer', function () {
+    return view('pages.volunteer');
+})->name('volunteer');
+
+Route::get('community', function () {
+    return view('pages.community');
+})->name('community');
 
 Route::post('/enquiries', [EnquiryController::class, 'store'])
     ->middleware('throttle:5,1')     // max 5 submissions per IP per minute

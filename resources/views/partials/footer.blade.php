@@ -39,10 +39,10 @@
             <a href="https://wa.me/442476000000?text=Hello%20The%20Companion%20Circle%2C%20I%20would%20like%20to%20enquire%20about%20companionship."
                target="_blank" rel="noopener noreferrer"
                aria-label="Chat on WhatsApp (opens in a new tab)">
-              WhatsApp: 024 7600 0000
+              WhatsApp: +44 7487 300764
             </a>
           </p>
-          <p><a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a></p>
+          <p><a href="mailto:hello@thecompanioncircle.co.uk">enquiriwe@thecompanioncircle.co.uk</a></p>
           <p>Monday to Friday, 9am–5pm</p>
         </div>
       </div>
@@ -55,8 +55,6 @@
           <li><a href="/services">Our services</a></li>
           <li><a href="/individual-companionship">Individual companionship</a></li>
           <li><a href="/activities">Activities and events</a></li>
-          <!-- <li><a href="#/coventry">Our community in Coventry</a></li> -->
-          <!-- <li><a href="#/blog">Blog and resources</a></li> -->
           <li><a href="/faqs">Frequently asked questions</a></li>
         </ul>
       </div>
@@ -85,8 +83,14 @@
     </div>
 
     <div class="footer-bottom">
-      <p>© <span id="year">2025</span> The Companion Circle.</p>
+      <p>© <span id="year"></span> The Companion Circle.</p>
       <p>Companionship only. Not a regulated care provider and not registered with the CQC.</p>
     </div>
   </div>
 </footer>
+
+@push('child-scripts')
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+@endpush

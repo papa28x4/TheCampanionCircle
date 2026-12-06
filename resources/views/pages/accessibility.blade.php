@@ -44,7 +44,7 @@
 
     <h2>Tell us if something is difficult</h2>
     <p>If you find any part of this website hard to use, please tell us. We will do our best to fix it and to give you the information you need in another way.</p>
-    <p>Email <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
+    <p>Email <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a> or call <a href="tel:+442476000000">024 7600 0000</a>.</p>
 
     <h2>Enforcement</h2>
     <p>If you are not satisfied with our response, you can contact the Equality Advisory and Support Service (EASS) for advice about your rights under the Equality Act 2010.</p>

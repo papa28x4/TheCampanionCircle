@@ -52,8 +52,8 @@
       <p>Tell us. A match that does not click is not a failure — it is just a match that did not click. We will arrange a different introduction without any awkwardness, and you will not be asked to justify yourself.</p>
 
       <div class="btn-row" style="margin-top:30px">
-        <a class="btn btn-primary" href="#/contact">Enquire about one-to-one companionship</a>
-        <a class="btn btn-outline" href="#/services">See all services</a>
+        <a class="btn btn-primary" href="{{ route('contact') }}">Enquire about one-to-one companionship</a>
+        <a class="btn btn-outline" href="{{ route('services') }}">See all services</a>
       </div>
     </div>
   </section>

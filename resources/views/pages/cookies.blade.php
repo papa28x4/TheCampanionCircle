@@ -33,7 +33,7 @@
 
       <h2>More information</h2>
       <p>For independent advice about cookies and online privacy, see the Information Commissioner's Office at <a href="https://ico.org.uk" rel="noopener" target="_blank">ico.org.uk</a>.</p>
-      <p>Questions? Email <a href="mailto:hello@thecompanioncircle.co.uk">hello@thecompanioncircle.co.uk</a>.</p>
+      <p>Questions? Email <a href="mailto:enquiries@thecompanioncircle.co.uk">enquiries@thecompanioncircle.co.uk</a>.</p>
     </div>
   </section>
 @endsection
