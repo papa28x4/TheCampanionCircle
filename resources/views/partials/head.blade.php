@@ -5,6 +5,7 @@
     <meta name="description" content="Friendly companionship, home visits, telephone befriending and social activities for older people across Coventry. Bringing friendship, care and connection.">
     <link rel="canonical" href="https://www.thecompanioncircle.org.uk/">
     <meta name="theme-color" content="#16324F">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.png">
 
     <!-- Open Graph / social -->
     <meta property="og:type" content="website">
@@ -26,6 +27,7 @@
 
     @stack('head')
     <link rel="stylesheet" href="{{ asset('css/index.css') }}">
+
 
     <x-structured-data path="organization.json" />
 </head>

@@ -1,6 +1,6 @@
 <header class="site-header" id="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#/home" data-nav="home">
+    <a class="brand" href="{{ route('home') }}" data-nav="home">
       <svg width="50" height="50" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
     <!-- navy disc -->
     <circle cx="32" cy="32" r="31" fill="#16324F"/>
